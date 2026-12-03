@@ -46,4 +46,4 @@ The public terms are in [LICENSE-PHILANTHROPY-WAIVER.txt](LICENSE-PHILANTHROPY-W
 
 Start with [ADOPTING.md](ADOPTING.md). A project should also use [CONTRIBUTING.md](CONTRIBUTING.md) or equivalent contributor terms if it wants to accept outside contributions while preserving the ability to grant commercial licenses and philanthropy waivers.
 
-Contact: turcioskevinr@gmail.com
+Core License is maintained by Warp Forge Inc. Contact: licensing@warpforge.co

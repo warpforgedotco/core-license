@@ -8,7 +8,7 @@ This certificate incorporates `LICENSE-PHILANTHROPY-WAIVER.txt`.
 - Core License version: `0.1.0`
 - Repository: `[repository URL]`
 - Licensor: `[legal name]`
-- Licensor contact: `turcioskevinr@gmail.com`
+- Licensor contact: `[license contact email]`
 
 ## Recipient
 
