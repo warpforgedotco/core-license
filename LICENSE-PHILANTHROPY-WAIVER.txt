@@ -84,4 +84,4 @@ These terms do not grant rights to Licensor or PSF trademarks, service marks, tr
 
 The governing law and venue are stated in the signed waiver certificate.
 
-License contact: turcioskevinr@gmail.com
+License contact: [license contact email]
